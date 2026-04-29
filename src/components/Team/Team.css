@@ -1,0 +1,172 @@
+.team {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.team-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.team-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #DCFCE7;
+  color: #22C55E;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.team-title {
+  font-size: 50px;
+  font-weight: 800;
+  margin-bottom: 60px;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 30px;
+}
+
+.team-card {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-img {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.team-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.team-card p {
+  font-size: 13px;
+  color: #015BBB;
+}
+
+.team-slider {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .team-grid {
+    display: none;
+  }
+
+  .team-slider {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .team-main-wrapper {
+    position: relative;
+  }
+
+  .team-main-img {
+    width: 100%;
+    max-width: 320px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .team-slider h3 {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .team-slider p {
+    font-size: 13px;
+    color: #015BBB;
+  }
+
+  .team-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .team-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    opacity: 0.4;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .team-thumb.active {
+    opacity: 1;
+    border: 2px solid #015BBB;
+  }
+
+  .team-progress {
+    width: 120px;
+    height: 4px;
+    background: #E5E5E5;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .team-progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #015BBB, #FCDA47);
+    transition: 0.3s;
+  }
+
+  .team-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  .team-arrow.left {
+    left: 10px;
+  }
+
+  .team-arrow.right {
+    right: 10px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .team-grid {
+    justify-content: center;
+  }
+
+  .team-card {
+    width: 45%;
+    max-width: 300px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .team-grid {
+    justify-content: flex-start;
+  }
+}

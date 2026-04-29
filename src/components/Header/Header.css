@@ -1,0 +1,198 @@
+.header {
+  width: 100%;
+  padding: 24px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  background: transparent;
+}
+
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: url('/hero-map-outline-header.png') center/cover no-repeat;
+
+  opacity: 1;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.header-inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+}
+
+.logo {
+  height: 48px;
+  display: block;
+}
+
+.header-nav {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  letter-spacing: 0.5px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-donate {
+  display: block;
+}
+
+.burger {
+  display: none;
+  background: none;
+  border: none;
+}
+
+.burger img {
+  width: 40px;
+  height: 40px;
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.mobile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  background: none;
+  border: none;
+}
+
+.close img {
+  width: 40px;
+  height: 40px;
+}
+
+.mobile-content {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+
+.mobile-decor {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: -230px;
+  min-width: 500px;
+}
+
+.mobile-decor::before {
+  content: "";
+  width: 500px;
+  height: 280px;
+  background: url('/dots.png') no-repeat center/contain;
+}
+
+.mobile-flag {
+  width: 400px;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 28px;
+}
+
+.mobile-nav a {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #000;
+  text-decoration: none;
+}
+
+.mobile-nav .btn {
+  margin-top: 40px;
+}
+
+@media (max-width: 1024px) {
+  .header {
+    background: transparent;
+    padding: 20px 0;
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  .header-donate {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .logo {
+    height: 42px;
+  }
+
+  .mobile-menu {
+    background: #fff url('/hero-map-outline-header.png') top left / cover no-repeat;
+  }
+}
+
+@media (max-width: 426px) {
+  .mobile-content {
+    display: block;
+    margin-top: 60px;
+  }
+
+  .mobile-decor {
+    display: none;
+  }
+
+  .mobile-nav {
+    align-items: flex-end;
+    gap: 24px;
+  }
+
+  .mobile-nav a {
+    font-size: 40px;
+  }
+
+  .mobile-nav .btn {
+    align-self: flex-end;
+
+    padding: 16px 32px;
+    font-size: 18px;
+    border-radius: 12px;
+  }
+}

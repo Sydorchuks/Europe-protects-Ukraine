@@ -1,0 +1,267 @@
+.contribute {
+  position: relative;
+  width: 100%;
+  background: #015BBB;
+  padding: 90px 0;
+  overflow: visible;
+}
+
+.wave {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.wave-top {
+  top: 0;
+}
+
+.wave-bottom {
+  bottom: 0;
+}
+
+.contribute-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.contribute-left {
+  max-width: 520px;
+  color: #fff;
+}
+
+.contribute-left h2 {
+  font-size: 90px;
+  font-weight: 800;
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.contribute-left p {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+.contribute-left .badge {
+  background: #fff !important;
+  color: #22C55E;
+}
+
+.buttons-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.button-row button {
+  width: 100%;
+  max-width: 400px;
+  height: 48px;
+  border-radius: 10px;
+  border: 2px solid #FCDA47;
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button-row button.active {
+  background: #fff;
+  color: #015BBB;
+}
+
+.dots {
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+}
+
+.dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.dot-indicator {
+  display: none;
+}
+
+.contribute-right {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+
+  .contribute-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    text-align: left;
+    padding: 0 40px;
+  }
+
+  .contribute-left {
+    max-width: 100%;
+  }
+
+  .contribute-left h2 {
+    font-size: 64px;
+    max-width: 70%;
+  }
+
+  .contribute-left p {
+    font-size: 16px;
+  }
+
+  .buttons {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .button-row {
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .button-row button {
+    width: 100%;
+    max-width: none;
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .dot-indicator {
+    display: block;
+    position: absolute;
+    bottom: -12px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0.5;
+    transition: left 0.3s ease;
+  }
+
+  .dot-indicator.pos-0 {
+    left: calc(16.66% - 4px);
+  }
+
+  .dot-indicator.pos-1 {
+    left: calc(50% - 4px);
+  }
+
+  .dot-indicator.pos-2 {
+    left: calc(83.33% - 4px);
+  }
+
+  .contribute-right {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .contribute-card {
+    width: 100%;
+    max-width: 460px;
+  }
+
+  .dots {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .contribute {
+    padding: 100px 0;
+  }
+
+  .contribute-container {
+    gap: 30px;
+  }
+
+  .contribute-left h2 {
+    font-size: 42px;
+  }
+
+  .contribute-left p {
+    font-size: 14px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .button-row {
+    width: 100%;
+  }
+
+  .button-row button {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .dot-indicator {
+    display: none;
+  }
+
+  .contribute-card {
+    max-width: 100%;
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .card-header h5 {
+    font-size: 18px;
+  }
+
+  .label {
+    font-size: 16px;
+  }
+
+  .radio-group {
+    gap: 12px;
+  }
+
+  .radio-group label {
+    font-size: 14px;
+  }
+
+  .radio-group input {
+    width: 18px;
+    height: 18px;
+  }
+
+  .donate-btn {
+    height: 48px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,192 @@
+.generators {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.generators-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.generators-left {
+  max-width: 700px;
+}
+
+.generators-title {
+  margin-top: 16px;
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 90px;
+  letter-spacing: -0.04em;
+  color: #252525;
+}
+
+.generators-title .blue {
+  color: #015BBB;
+}
+
+.generators-title .yellow {
+  color: #FCDA47;
+}
+
+.generators-text {
+  margin-top: 24px;
+  font-size: 18px;
+  line-height: 25px;
+  color: #252525;
+  max-width: 600px;
+}
+
+.generators-left .btn {
+  margin-top: 32px;
+  width: 235px;
+  color: #015BBB;
+}
+
+.generators-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.generator-image {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+@media(min-width: 1300px){
+  .generators-right {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .generator-image {
+    position: absolute;
+    right: -140px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 700px;
+    max-width: none;
+    height: auto;
+  }
+}
+
+@media (max-width: 1024px) {
+  .generators{
+    padding-top:20px;
+    padding-bottom: 20px;
+  }
+
+  .generators .container {
+    max-width: 100%;
+    padding: 0 40px;
+  }
+
+  .generators-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .generators-left {
+    flex: 1;
+    max-width: 520px;
+  }
+
+  .generators-title {
+    font-size: 52px;
+    line-height: 60px;
+  }
+
+  .generators-text {
+    font-size: 16px;
+    line-height: 22px;
+    max-width: 460px;
+  }
+
+  .generators-left .btn {
+    margin-top: 80px;
+    width: 220px;
+  }
+
+  .generators-right {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .generator-image {
+    position: absolute;
+    top: -160px;
+    right: -88px;
+    width: 570px;
+    max-width: none;
+    height: auto;
+  }
+}
+
+@media (max-width: 430px) {
+
+  .generators {
+    padding: 50px 10px;
+    margin-bottom: 70px;
+  }
+
+  .generators .container {
+    padding: 0 20px;
+  }
+
+  .generators-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .generators-left {
+    width: 100%;
+  }
+
+  .generators-title {
+    font-size: 42px;
+    line-height: 50px;
+  }
+
+  .generators-text {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .generators-right {
+    order: 2;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    left: -100px;
+    margin-top: -140px;
+  }
+
+  .generator-image {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .generators-left .btn {
+    order: 3;
+    width: 100%;
+    height: 48px;
+    margin-top: 240px;
+  }
+
+}
